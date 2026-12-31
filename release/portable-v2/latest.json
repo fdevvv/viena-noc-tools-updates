@@ -3,9 +3,9 @@
   "channel": "RELEASE",
   "distribution": "portable",
   "extension_id": "imhfmfaclljjbegahmoacndiimjdmklh",
-  "latest": "1.3.85",
-  "build": "1.3.85",
+  "latest": "1.3.86",
+  "build": "1.3.86",
   "install_mode": "automatic-zip",
-  "zip_url": "https://raw.githubusercontent.com/fdevvv/viena-noc-tools-updates/refs/heads/main/release/portable-v2/VIENA_NOC_Tools_PORTABLE_v1.3.85.zip",
-  "zip_sha256": "4ea844ac8b9c813d781f733048fdb5dc5c40f322584fcfd63d1d089e51c98b70"
+  "zip_url": "https://raw.githubusercontent.com/fdevvv/viena-noc-tools-updates/refs/heads/main/release/portable-v2/VIENA_NOC_Tools_PORTABLE_v1.3.86.zip",
+  "zip_sha256": "2b10aa05156f820df769d7a3c1e3d9edaa4002fc08171e05bff4eaae8885c7e5"
 }
